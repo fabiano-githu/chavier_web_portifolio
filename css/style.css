@@ -67,14 +67,16 @@ body {
     gap: 1rem;
 }
 
-.header img {
+.logo {
     display: block;
+    height: 100px;
+    width: auto;
+    transition: transform 0.3s ease, filter 0.3s ease;
 }
 
-.logo {
-    height:80px ;
-    width: auto;
-    
+.logo:hover {
+    transform: scale(1.05);
+    filter: drop-shadow(0 8px 15px rgba(0, 0, 0, 0.3));
 }
 
 
