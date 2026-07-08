@@ -1,0 +1,73 @@
+/* css/register.css */
+/* Folha de estilos de register.html */
+
+.register h2,
+.register p {
+    text-align: center;
+}
+
+.register form {
+    display: block;
+    max-width: 500px;
+    margin: auto;
+}
+
+.register label {
+    display: block;
+    text-align: left;
+    font-weight: 600;
+    padding: 0.1rem 0 0.2rem 0.25rem;
+}
+
+.register input,
+.register select,
+.register textarea,
+.register button {
+    display: block;
+    width: 100%;
+    font-family: inherit;
+    font-size: inherit;
+    padding: 0.25rem 0.5rem;
+}
+
+.register input,
+.register select,
+.register textarea {
+    max-width: 500px;
+    min-width: 500px;
+    background-color: rgb(212, 235, 241);
+    color: rgb(32, 32, 32);
+    border: 1px solid rgb(21, 181, 230);
+    border-radius: 0.4rem;
+}
+
+.register input:valid,
+.register select:valid,
+.register textarea:valid {
+    background-color: rgb(248, 244, 245);
+    border: 1px solid rgb(21, 181, 230);
+    border-bottom: 2px solid rgb(21, 181, 230);
+}
+
+.register textarea {
+    min-height: 150px;
+    max-height: 150px;
+    resize: none;
+}
+
+.register button {
+    width: 25%;
+    display: block;
+    margin: 1rem auto;
+    background-color: rgb(21, 181, 230);
+    color: rgb(241, 245, 247);
+    border: none;
+    border-radius: 0.4rem;
+    padding: 0.5rem 1rem;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.register button:hover {
+    background-color: rgb(164, 191, 199);
+}

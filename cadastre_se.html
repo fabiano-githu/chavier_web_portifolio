@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/register.css.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="icon" href="img/portfolio_logo_hexagon_finalhhhhh.png">
+
+    <title>ChavierWebMídia</title>
+</head>
+<body>
+
+
+
+    <div id="wrap"> 
+
+
+        <header>
+            <div class="header limit">
+                <a href="index.html"><img src="img/portfolio_logo_hexagon_finalhhhhh.png" class="logo"  alt="Logotipo de ChavierWebMídia"></a>
+                <h1>Portifólio</h1>
+
+                <!-- Formulário de epsquisa no site -->
+                <form action="https://www.google.com/search" target="_blank" method="get">
+                    <input type="search" name="q" placeholder="Procurar...">
+                    <button type="submit"><i class="fa-solid fa-magnifying-glass fa-fw"></i></button>
+                </form>
+
+            </div>
+        </header>
+
+        <nav>
+            <div class="nav limit">
+                <a href="index.html">Início</a>
+                <a href="contacts.html">Contatos</a>
+                <a href="about.html">Sobre</a>
+                <a href="cadastre_se.html">Cadastre-se</a>
+            </div>
+        </nav>
+
+        
+
+
+        <main>
+            
+            <div class="main limit contacts">
+
+                <section class="register">
+
+                    <h2>Cadastre-se</h2>
+
+                    <P> Realize seu cadastro para acessar todas as funcionalidades da plataforma de forma rápida e segura. </P>
+                    <p class="rer small"> Todos os campos são obrigatórios. </p>
+
+                    <form action="#" method="post" class="register-form">
+
+                    <p>
+                        <label for="nome">Nome Completo</label>
+                        <input
+                            type="text"
+                            id="nome"
+                            name="nome"
+                            placeholder="Digite seu nome completo"
+                            minlength="3"
+                            maxlength="127"
+                            required>
+                    </p>
+
+                    <p>
+                        <label for="email">E-mail</label>
+                        <input
+                            type="email"
+                            id="email"
+                            name="email"
+                            placeholder="Digite seu e-mail"
+                            maxlength="127"
+                            required>
+                    </p>
+
+                    <p>
+                        <label for="nascimento">Data de Nascimento</label>
+                        <input
+                            type="date"
+                            id="nascimento"
+                            name="nascimento"
+                            required>
+                    </p>
+
+                    <p>
+                        <label for="telefone">Telefone</label>
+                        <input
+                            type="tel"
+                            id="telefone"
+                            name="telefone"
+                            placeholder="(00) 00000-0000"
+                            minlength="10"
+                            maxlength="15"
+                            required>
+                    </p>
+
+                    <p>
+                        <label for="tipo">Tipo de Usuário</label>
+                        <select id="tipo" name="tipo" required>
+                            <option value="">Selecione</option>
+                            <option value="aluno">Aluno</option>
+                            <option value="instrutor">Instrutor</option>
+                        </select>
+                    </p>
+
+                    <p>
+                        <label for="curso">Curso</label>
+                        <select id="curso" name="curso" required>
+                            <option value="">Selecione um curso</option>
+                            <option value="html">HTML</option>
+                            <option value="css">CSS</option>
+                            <option value="javascript">JavaScript</option>
+                            <option value="python">Python</option>
+                            <option value="java">Java</option>
+                            <option value="banco_dados">Banco de Dados</option>
+                        </select>
+                    </p>
+
+                    <p>
+                        <label for="senha">Criar Senha</label>
+                        <input
+                            type="password"
+                            id="senha"
+                            name="senha"
+                            placeholder="Crie uma senha"
+                            minlength="8"
+                            maxlength="32"
+                            required>
+                    </p>
+
+                    <p>
+                        <label for="confirmarSenha">Repita a Senha</label>
+                        <input
+                            type="password"
+                            id="confirmarSenha"
+                            name="confirmarSenha"
+                            placeholder="Repita a senha"
+                            minlength="8"
+                            maxlength="32"
+                            required>
+                    </p>
+
+                    <p>
+                        <button type="submit">Cadastrar</button>
+                    </p>
+
+                </form>
+
+                   
+                </section>
+
+                <aside>
+                    <h3>Mais Serviços</h3>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Odio unde eius assumenda accusantium.
+                    </p>
+                </aside>
+
+            </div>
+        </main>
+
+      
+        <footer>
+
+           <div class="footer-top limit">
+                <a href="index.html"><i class="fa-solid fa-house fa-fw"></i></a>
+                <div>&copy; 2026 Chavier Web Mídia</div>
+                <a href="#top"><i class="fa-solid fa-circle-up fa-fw"></i></a>
+            </div>
+
+
+            <div class="footer-botton limit">
+                
+                <div class="footer-social">
+                    <h5>Redes Sociais:</h5>
+                    <ul>
+                        <li><a href="https://facebook.com" target="_blank">Facebook</a></li>
+                        <li><a href="https://instagram.com" target="_blank">Instagram</a></li>
+                        <li><a href="https://github.com" target="_blank">Github.com</a></li>
+                        <li><a href="https://youtube.com" target="_blank">Youtube</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-links">
+                    <h5>Acesso rápido:</h5>
+                    <ul>
+                        <li><a href="index.html">Início</a></li>
+                        <li><a href="contacts.html">Contatos</a></li>
+                        <li><a href="about.html">Sobre</a></li>
+                        <li><a href="cadastre_se.html">Cadastre-se</a></li>
+                        <li><a href="privacy.html">Sua privacidade</a></li>
+                    </ul>
+                </div>
+
+            </div>
+        </footer>
+
+    </div>
+
+
+
+    
+    
+</body>
+</html>
